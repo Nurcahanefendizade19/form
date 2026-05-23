@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hesabına daxil ol</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+CU+Guides&family=Playwrite+NZ+Basic+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+        <div class="shapes">
+        <img src="images/Group (1).svg" class="shape s1">
+        <img src="images/Group (2).svg" class="shape s2">
+        <img src="images/Group (3).svg" class="shape s3">
+        <img src="images/Group (4).svg" class="shape s4">
+        <img src="images/Group (5).svg" class="shape s5">
+        <img src="images/Group (6).svg" class="shape s6">
+    </div>
+    <main>
+      <div class="cent1">
+        <div class="frm">
+          <div id="successMessage" class="success-message"></div>
+          <h1>by Nunu</h1>
+          <h2>Login</h2>
+
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="username@gmail.com" />
+          <span class="error" id="emailError"></span>
+          </div>
+          <!-- ← email input-group bağlandı -->
+
+          <div class="input-group">
+    <label for="password">Password</label>
+    <div class="password-wrapper">
+        <input type="password" id="password" placeholder="Password">
+        <i class="fa-regular fa-eye" id="togglePassword"></i>
+    </div>
+    <span class="error" id="passwordError"></span>
+</div>
+          <!-- ← password input-group bağlandı -->
+
+          <a href="#">Forgot Password</a>
+
+          <button type="submit">Sign in</button>
+
+          <p style="display: flex; justify-content: center; align-items: center;">or continue with</p>
+
+          <div class="social-buttons">
+            <button><i class="fa-brands fa-google"></i></button>
+            <button><i class="fa-brands fa-github"></i></button>
+            <button><i class="fa-brands fa-facebook"></i></button>
+          </div>
+          <!-- ← social-buttons bağlandı -->
+
+          <p>Don't have an account?  <a href="#" style="font-weight: 400;"> Register for free</a></p>
+        </div>
+        <!-- ← frm bağlandı -->
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
